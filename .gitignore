@@ -1,0 +1,9 @@
+/target
+*.vault
+vault.json
+vault.json.tmp
+*.tmp
+.env
+.DS_Store
+.idea/
+.vscode/
